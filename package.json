@@ -1,0 +1,5 @@
+{
+  "scripts": {
+    "lint:wiki": "node scripts/wiki-lint.js"
+  }
+}

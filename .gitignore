@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# logs
+npm-debug.log*
+pnpm-debug.log*
+
+# env
+.env
+
+# macOS
+.DS_Store
+
+# build
+dist/
