@@ -62,7 +62,7 @@ They are not strictly enforced but should be followed to keep the system consist
 
 - Customer-specific balances should be tracked via analytics (partyId, invoiceId), not via separate accounts.
 - The chart of accounts should remain stable and not grow with operational data.
-- Accounts represent types of values, not individual entities.
+- Accounts represent categories of financial values (e.g. cash, receivables, expenses), not individual parties, invoices, or transactions.
 
 ## Related Pages
 
