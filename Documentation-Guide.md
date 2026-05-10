@@ -35,6 +35,10 @@ Accounting Flows
 Offline-First Storage
   ↓
 Slovenia MVP
+  ↓
+MVP Flows
+  ↓
+App Initialization Flow
 ```
 
 ### Principles
@@ -65,6 +69,8 @@ Each page has a single responsibility:
 | Accounting Flows      | examples of operations     |
 | Offline-First Storage | persistence and sync       |
 | Slovenia MVP          | localization               |
+| MVP Flows             | stable workflow index      |
+| App Initialization Flow | startup and onboarding flow |
 
 ---
 
@@ -95,6 +101,18 @@ Each page has a single responsibility:
 
 * describes persistence only
 * does not redefine domain logic
+
+### Product Flows
+
+* list stable user-facing workflows
+* link to domain, accounting, storage, and localization details
+* do not contain detailed UI prototypes
+
+### App Initialization Flow
+
+* describes startup, onboarding, import, and restore behavior
+* can include application state transitions
+* does not define accounting entities
 
 ---
 
@@ -166,6 +184,10 @@ Accounting:
 Infrastructure:
 
 - [Offline-First Storage](Offline-First-Storage)
+
+Product flows:
+
+- [MVP Flows](MVP-Flows)
 
 Localization:
 
@@ -266,7 +288,7 @@ When adding a new page, decide:
 1. Which layer it belongs to:
 
 ```text
-Domain / Rules / Accounting / Infrastructure / Localization
+Domain / Rules / Accounting / Infrastructure / Localization / Product flows
 ```
 
 2. Where it fits in navigation

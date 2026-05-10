@@ -60,6 +60,12 @@ Understand implementation:
 Understand localization:
 
 - [Slovenia MVP](Slovenia-MVP)
+
+Understand product workflows:
+
+- [MVP Flows](MVP-Flows)
+- [App Initialization Flow](App-Initialization-Flow)
+
 ---
 
 ## Status

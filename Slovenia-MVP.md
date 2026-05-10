@@ -113,7 +113,7 @@ The exact reporting implementation can be added later.
 
 Initial bank import target:
 
-- NLB PDF statement parsing
+- NLB XML statement parsing
 
 The importer should create BankTransaction entities.
 
